@@ -1,0 +1,47 @@
+{
+    "top1": {
+        "brand": "A.K.O.O Clothing",
+        "price": "799฿",
+        "img": "top1.jpg"
+    },
+    "top2": {
+        "brand": "B.K.T Clothing",
+        "price": "499฿",
+        "img": "top2.jpg"
+    },
+    "top3": {
+        "brand": "CC Clothing",
+        "price": "349฿",
+        "img": "top3.jpg"
+    },
+    "top4": {
+        "brand": "B.K.T Clothing",
+        "price": "390฿",
+        "img": "top4.jpg"
+    },
+    "top5": {
+        "brand": "B.K.T Clothing",
+        "price": "559฿",
+        "img": "top5.jpg"
+    },
+    "top6": {
+        "brand": "B.K.T Clothing",
+        "price": "599฿",
+        "img": "top6.jpg"
+    },
+    "top7": {
+        "brand": "B.K.T Clothing",
+        "price": "625฿",
+        "img": "top7.jpg"
+    },
+    "top8": {
+        "brand": "B.K.T Clothing",
+        "price": "485฿",
+        "img": "top8.jpg"
+    },
+    "top9": {
+        "brand": "B.K.T Clothing",
+        "price": "299฿",
+        "img": "top9.jpg"
+    }
+}
